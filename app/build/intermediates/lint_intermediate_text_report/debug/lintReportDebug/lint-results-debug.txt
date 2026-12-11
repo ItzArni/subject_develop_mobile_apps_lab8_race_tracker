@@ -1,0 +1,79 @@
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/src/main/AndroidManifest.xml:31: Warning: Redundant label can be removed [RedundantLabel]
+            android:label="@string/app_name"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "RedundantLabel":
+   When an activity does not have a label attribute, it will use the one from
+   the application tag. Since the application has already specified the same
+   label, the label on this activity can be omitted.
+
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/build.gradle.kts:26: Warning: A newer version of androidx.navigation:navigation-compose than 2.8.5 is available: 2.10.2 [GradleDependency]
+    implementation("androidx.navigation:navigation-compose:2.8.5")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/build.gradle.kts:29: Warning: A newer version of androidx.navigation:navigation-testing than 2.8.5 is available: 2.10.2 [GradleDependency]
+    androidTestImplementation("androidx.navigation:navigation-testing:2.8.5")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/build.gradle.kts:31: Warning: A newer version of androidx.compose:compose-bom than 2024.09.00 is available: 2026.12.00 [GradleDependency]
+    implementation(platform("androidx.compose:compose-bom:2024.09.00"))
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/build.gradle.kts:32: Warning: A newer version of androidx.activity:activity-compose than 1.8.2 is available: 1.13.0 [GradleDependency]
+    implementation("androidx.activity:activity-compose:1.8.2")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/build.gradle.kts:38: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/build.gradle.kts:39: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/build.gradle.kts:42: Warning: A newer version of androidx.compose:compose-bom than 2024.09.00 is available: 2026.12.00 [GradleDependency]
+    androidTestImplementation(platform("androidx.compose:compose-bom:2024.09.00"))
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/src/main/java/com/example/racetracker/ui/RaceParticipant.kt:45: Information: Prefer mutableIntStateOf instead of mutableStateOf [AutoboxingStateCreation from androidx.compose.runtime]
+    var currentProgress by mutableStateOf(initialProgress)
+                           ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "AutoboxingStateCreation":
+   Calling mutableStateOf<T>() when T is either backed by a primitive type on
+   the JVM or is a value class results in a state implementation that requires
+   all state values to be boxed. This usually causes an additional allocation
+   for each state write, and adds some additional work to auto-unbox values
+   when reading the value of the state. Instead, prefer to use a specialized
+   primitive state implementation for Int, Long, Float, and Double when the
+   state does not need to track null values and does not override the default
+   SnapshotMutationPolicy. See mutableIntStateOf(), mutableLongStateOf(),
+   mutableFloatStateOf(), and mutableDoubleStateOf() for more information.
+
+   Vendor: Jetpack Compose
+   Identifier: androidx.compose.runtime
+   Feedback: https://issuetracker.google.com/issues/new?component=612128
+
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/src/main/res/values/strings.xml:23: Warning: The resource R.string.player_one_name appears to be unused [UnusedResources]
+    <string name="player_one_name">Player 1</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab8_race_tracker/app/src/main/res/values/strings.xml:24: Warning: The resource R.string.player_two_name appears to be unused [UnusedResources]
+    <string name="player_two_name">Player 2</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+0 errors, 10 warnings

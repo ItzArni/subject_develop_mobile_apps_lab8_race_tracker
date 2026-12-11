@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.0" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.racetracker.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.player_one_name"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="23"
+            column="13"
+            startOffset="936"
+            endLine="23"
+            endColumn="35"
+            endOffset="958"/>
+        <location id="R.string.player_two_name"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="24"
+            column="13"
+            startOffset="989"
+            endLine="24"
+            endColumn="35"
+            endOffset="1011"/>
+        <entry
+            name="model"
+            string="dimen[padding_small(U),padding_medium(U),padding_large(U),progress_indicator_height(U),progress_indicator_corner_radius(U)],drawable[ic_launcher_background(U),ic_launcher_foreground(U),ic_launcher_foreground_1(R),ic_walk(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(U),run_a_race(U),pause(U),start(U),reset(U),progress_percentage(U),player_one_name(D),player_two_name(D)],style[Theme_RaceTracker(U)];6^7,9^5^6,a^5^6;;;"/>
+    </map>
+
+</incidents>

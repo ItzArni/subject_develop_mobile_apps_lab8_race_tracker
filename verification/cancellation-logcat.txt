@@ -1,0 +1,3 @@
+--------- beginning of main
+12-11 22:35:37.005  4441  4441 E RaceParticipant: Player 1: The coroutine scope left the composition
+12-11 22:35:37.005  4441  4441 E RaceParticipant: Player 2: The coroutine scope left the composition
